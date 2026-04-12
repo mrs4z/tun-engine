@@ -8,7 +8,7 @@ package device
 import (
 	"fmt"
 
-	"github.com/amnezia-vpn/amneziawg-go/tun"
+	"github.com/mrs4z/tun-engine/tun"
 )
 
 const DefaultMTU = 1420

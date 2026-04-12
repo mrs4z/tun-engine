@@ -20,7 +20,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/amnezia-vpn/amneziawg-go/ipc/namedpipe"
+	"github.com/mrs4z/tun-engine/ipc/namedpipe"
 	"golang.org/x/sys/windows"
 )
 

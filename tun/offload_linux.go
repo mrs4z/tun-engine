@@ -12,7 +12,7 @@ import (
 	"io"
 	"unsafe"
 
-	"github.com/amnezia-vpn/amneziawg-go/conn"
+	"github.com/mrs4z/tun-engine/conn"
 	"golang.org/x/sys/unix"
 )
 

@@ -7,7 +7,7 @@
 
 package device
 
-import "github.com/amnezia-vpn/amneziawg-go/conn"
+import "github.com/mrs4z/tun-engine/conn"
 
 const (
 	QueueStagedSize            = conn.IdealBatchSize

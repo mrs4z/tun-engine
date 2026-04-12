@@ -17,8 +17,8 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/amnezia-vpn/amneziawg-go/conn"
-	"github.com/amnezia-vpn/amneziawg-go/rwcancel"
+	"github.com/mrs4z/tun-engine/conn"
+	"github.com/mrs4z/tun-engine/rwcancel"
 	"golang.org/x/sys/unix"
 )
 

@@ -10,8 +10,8 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/amnezia-vpn/amneziawg-go/conn"
-	"github.com/amnezia-vpn/amneziawg-go/tun/tuntest"
+	"github.com/mrs4z/tun-engine/conn"
+	"github.com/mrs4z/tun-engine/tun/tuntest"
 )
 
 func TestCurveWrappers(t *testing.T) {
