@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/Jigsaw-Code/outline-sdk/x/mobileproxy"
-	awg "github.com/mrs4z/tun-engine/outline"
+	awg "github.com/potok-vpn/awg-engine/outline"
 )
 
 const cfg = `

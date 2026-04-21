@@ -17,7 +17,7 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"github.com/mrs4z/tun-engine/conn/winrio"
+	"github.com/potok-vpn/awg-engine/conn/winrio"
 )
 
 const (

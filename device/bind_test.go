@@ -8,7 +8,7 @@ package device
 import (
 	"errors"
 
-	"github.com/mrs4z/tun-engine/conn"
+	"github.com/potok-vpn/awg-engine/conn"
 )
 
 type DummyDatagram struct {

@@ -22,7 +22,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mrs4z/tun-engine/tun"
+	"github.com/potok-vpn/awg-engine/tun"
 
 	"golang.org/x/net/dns/dnsmessage"
 	"gvisor.dev/gvisor/pkg/buffer"

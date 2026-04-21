@@ -11,10 +11,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mrs4z/tun-engine/conn"
-	"github.com/mrs4z/tun-engine/ratelimiter"
-	"github.com/mrs4z/tun-engine/rwcancel"
-	"github.com/mrs4z/tun-engine/tun"
+	"github.com/potok-vpn/awg-engine/conn"
+	"github.com/potok-vpn/awg-engine/ratelimiter"
+	"github.com/potok-vpn/awg-engine/rwcancel"
+	"github.com/potok-vpn/awg-engine/tun"
 )
 
 type Device struct {

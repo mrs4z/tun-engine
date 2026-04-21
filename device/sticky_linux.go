@@ -20,8 +20,8 @@ import (
 
 	"golang.org/x/sys/unix"
 
-	"github.com/mrs4z/tun-engine/conn"
-	"github.com/mrs4z/tun-engine/rwcancel"
+	"github.com/potok-vpn/awg-engine/conn"
+	"github.com/potok-vpn/awg-engine/rwcancel"
 )
 
 func (device *Device) startRouteListener(bind conn.Bind) (*rwcancel.RWCancel, error) {

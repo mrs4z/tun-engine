@@ -12,7 +12,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mrs4z/tun-engine/conn"
+	"github.com/potok-vpn/awg-engine/conn"
 )
 
 type Peer struct {

@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mrs4z/tun-engine/conn"
+	"github.com/potok-vpn/awg-engine/conn"
 	"golang.org/x/crypto/chacha20poly1305"
 	"golang.org/x/net/ipv4"
 	"golang.org/x/net/ipv6"

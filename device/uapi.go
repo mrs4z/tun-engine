@@ -18,7 +18,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mrs4z/tun-engine/ipc"
+	"github.com/potok-vpn/awg-engine/ipc"
 )
 
 type IPCError struct {

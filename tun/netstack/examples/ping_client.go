@@ -17,9 +17,9 @@ import (
 	"golang.org/x/net/icmp"
 	"golang.org/x/net/ipv4"
 
-	"github.com/mrs4z/tun-engine/conn"
-	"github.com/mrs4z/tun-engine/device"
-	"github.com/mrs4z/tun-engine/tun/netstack"
+	"github.com/potok-vpn/awg-engine/conn"
+	"github.com/potok-vpn/awg-engine/device"
+	"github.com/potok-vpn/awg-engine/tun/netstack"
 )
 
 func main() {

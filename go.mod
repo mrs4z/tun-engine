@@ -1,4 +1,4 @@
-module github.com/mrs4z/tun-engine
+module github.com/potok-vpn/awg-engine
 
 go 1.24.4
 

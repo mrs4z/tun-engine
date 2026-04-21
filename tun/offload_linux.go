@@ -12,7 +12,7 @@ import (
 	"io"
 	"unsafe"
 
-	"github.com/mrs4z/tun-engine/conn"
+	"github.com/potok-vpn/awg-engine/conn"
 	"golang.org/x/sys/unix"
 )
 

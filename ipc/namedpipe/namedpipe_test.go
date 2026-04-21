@@ -20,7 +20,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mrs4z/tun-engine/ipc/namedpipe"
+	"github.com/potok-vpn/awg-engine/ipc/namedpipe"
 	"golang.org/x/sys/windows"
 )
 
