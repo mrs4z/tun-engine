@@ -10,8 +10,8 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/potok-vpn/awg-engine/conn"
-	"github.com/potok-vpn/awg-engine/tun/tuntest"
+	"github.com/potok-vpn/tun-engine/conn"
+	"github.com/potok-vpn/tun-engine/tun/tuntest"
 )
 
 func TestCurveWrappers(t *testing.T) {

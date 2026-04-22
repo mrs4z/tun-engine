@@ -11,10 +11,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/potok-vpn/awg-engine/conn"
-	"github.com/potok-vpn/awg-engine/ratelimiter"
-	"github.com/potok-vpn/awg-engine/rwcancel"
-	"github.com/potok-vpn/awg-engine/tun"
+	"github.com/potok-vpn/tun-engine/conn"
+	"github.com/potok-vpn/tun-engine/ratelimiter"
+	"github.com/potok-vpn/tun-engine/rwcancel"
+	"github.com/potok-vpn/tun-engine/tun"
 )
 
 type Device struct {

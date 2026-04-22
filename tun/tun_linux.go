@@ -17,8 +17,8 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/potok-vpn/awg-engine/conn"
-	"github.com/potok-vpn/awg-engine/rwcancel"
+	"github.com/potok-vpn/tun-engine/conn"
+	"github.com/potok-vpn/tun-engine/rwcancel"
 	"golang.org/x/sys/unix"
 )
 

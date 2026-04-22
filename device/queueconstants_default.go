@@ -7,7 +7,7 @@
 
 package device
 
-import "github.com/potok-vpn/awg-engine/conn"
+import "github.com/potok-vpn/tun-engine/conn"
 
 const (
 	QueueStagedSize            = conn.IdealBatchSize

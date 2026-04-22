@@ -23,10 +23,10 @@ import (
 
 	"go.uber.org/atomic"
 
-	"github.com/potok-vpn/awg-engine/conn"
-	"github.com/potok-vpn/awg-engine/conn/bindtest"
-	"github.com/potok-vpn/awg-engine/tun"
-	"github.com/potok-vpn/awg-engine/tun/tuntest"
+	"github.com/potok-vpn/tun-engine/conn"
+	"github.com/potok-vpn/tun-engine/conn/bindtest"
+	"github.com/potok-vpn/tun-engine/tun"
+	"github.com/potok-vpn/tun-engine/tun/tuntest"
 )
 
 // uapiCfg returns a string that contains cfg formatted use with IpcSet.

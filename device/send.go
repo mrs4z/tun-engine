@@ -16,8 +16,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/potok-vpn/awg-engine/conn"
-	"github.com/potok-vpn/awg-engine/tun"
+	"github.com/potok-vpn/tun-engine/conn"
+	"github.com/potok-vpn/tun-engine/tun"
 	"golang.org/x/crypto/chacha20poly1305"
 	"golang.org/x/net/ipv4"
 	"golang.org/x/net/ipv6"

@@ -15,7 +15,7 @@ import (
 	"golang.org/x/crypto/chacha20poly1305"
 	"golang.org/x/crypto/poly1305"
 
-	"github.com/potok-vpn/awg-engine/tai64n"
+	"github.com/potok-vpn/tun-engine/tai64n"
 )
 
 type handshakeState int

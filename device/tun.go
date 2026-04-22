@@ -8,7 +8,7 @@ package device
 import (
 	"fmt"
 
-	"github.com/potok-vpn/awg-engine/tun"
+	"github.com/potok-vpn/tun-engine/tun"
 )
 
 const DefaultMTU = 1420

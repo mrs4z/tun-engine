@@ -9,7 +9,7 @@ import (
 	"net"
 	"os"
 
-	"github.com/potok-vpn/awg-engine/rwcancel"
+	"github.com/potok-vpn/tun-engine/rwcancel"
 	"golang.org/x/sys/unix"
 )
 

@@ -14,10 +14,10 @@ import (
 	"runtime"
 	"strconv"
 
-	"github.com/potok-vpn/awg-engine/conn"
-	"github.com/potok-vpn/awg-engine/device"
-	"github.com/potok-vpn/awg-engine/ipc"
-	"github.com/potok-vpn/awg-engine/tun"
+	"github.com/potok-vpn/tun-engine/conn"
+	"github.com/potok-vpn/tun-engine/device"
+	"github.com/potok-vpn/tun-engine/ipc"
+	"github.com/potok-vpn/tun-engine/tun"
 	"golang.org/x/sys/unix"
 )
 

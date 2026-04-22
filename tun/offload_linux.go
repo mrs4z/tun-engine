@@ -12,7 +12,7 @@ import (
 	"io"
 	"unsafe"
 
-	"github.com/potok-vpn/awg-engine/conn"
+	"github.com/potok-vpn/tun-engine/conn"
 	"golang.org/x/sys/unix"
 )
 

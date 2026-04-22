@@ -1,4 +1,4 @@
-module github.com/potok-vpn/awg-engine
+module github.com/potok-vpn/tun-engine
 
 go 1.24.4
 

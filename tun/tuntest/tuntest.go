@@ -11,7 +11,7 @@ import (
 	"net/netip"
 	"os"
 
-	"github.com/potok-vpn/awg-engine/tun"
+	"github.com/potok-vpn/tun-engine/tun"
 )
 
 func Ping(dst, src netip.Addr) []byte {

@@ -8,7 +8,7 @@ package ipc
 import (
 	"net"
 
-	"github.com/potok-vpn/awg-engine/ipc/namedpipe"
+	"github.com/potok-vpn/tun-engine/ipc/namedpipe"
 	"golang.org/x/sys/windows"
 )
 
