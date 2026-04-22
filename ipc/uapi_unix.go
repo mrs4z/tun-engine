@@ -24,9 +24,8 @@ const (
 	IpcErrorUnknown   = -55 // ENOANO
 )
 
-// socketDirectory is variable because it is modified by a linker
-// flag in wireguard-android.
-var socketDirectory = "/var/run/amneziawg"
+// socketDirectory is variable because it is modified by a linker flag.
+var socketDirectory = "/var/run/ptxtunnel"
 
 func sockPath(iface string) string {
 	return fmt.Sprintf("%s/%s.sock", socketDirectory, iface)
