@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2017-2025 WireGuard LLC. All Rights Reserved.
+ * Copyright © 2026 Potok VPN. All rights reserved.
  */
 
 // Package replay implements an efficient anti-replay algorithm as specified in RFC 6479.
