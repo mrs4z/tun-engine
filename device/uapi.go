@@ -169,6 +169,9 @@ func (device *Device) IpcGetOperation(w io.Writer) error {
 			sendf("tx_bytes=%d", peer.txBytes.Load())
 			sendf("rx_bytes=%d", peer.rxBytes.Load())
 			sendf("persistent_keepalive_interval=%d", peer.persistentKeepaliveInterval.Load())
+			if rl := peer.RateLimitBytesPerSec(); rl > 0 {
+				sendf("rate_limit=%d", rl)
+			}
 
 			device.allowedips.EntriesForPeer(peer, func(prefix netip.Prefix) bool {
 				sendf("allowed_ip=%s", prefix.String())
@@ -580,6 +583,23 @@ func (device *Device) handlePeerLine(
 
 		// Send immediate keepalive if we're turning it on and before it wasn't on.
 		peer.pkaOn = old == 0 && secs != 0
+
+	case "rate_limit":
+		// Per-peer download throttle in bytes/sec. 0 = unlimited (clears
+		// any existing limit). Applied on the send path; see rate_limit.go.
+		// Exposed via UAPI so the agent's peer:set-speed-limit command can
+		// reach the daemon over the same control channel that `awg set`
+		// uses for peers / endpoints / keepalive.
+		bytesPerSec, err := strconv.ParseUint(value, 10, 64)
+		if err != nil {
+			return ipcErrorf(
+				ipc.IpcErrorInvalid,
+				"failed to set rate_limit: %w",
+				err,
+			)
+		}
+		device.log.Verbosef("%v - UAPI: Updating rate_limit to %d bytes/sec", peer.Peer, bytesPerSec)
+		peer.SetRateLimit(bytesPerSec)
 
 	case "replace_allowed_ips":
 		device.log.Verbosef("%v - UAPI: Removing all allowedips", peer.Peer)

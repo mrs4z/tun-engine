@@ -56,6 +56,11 @@ type Peer struct {
 	cookieGenerator             CookieGenerator
 	trieEntries                 list.List
 	persistentKeepaliveInterval atomic.Uint32
+
+	// Per-peer download throttle. Loaded via atomic.Pointer so the hot
+	// SendStagedPackets path doesn't take a mutex when there's no limit
+	// configured. nil = unthrottled. See rate_limit.go for semantics.
+	rateLimit atomic.Pointer[peerRateState]
 }
 
 func (device *Device) NewPeer(pk NoisePublicKey) (*Peer, error) {

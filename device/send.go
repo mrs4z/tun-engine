@@ -591,6 +591,25 @@ func (peer *Peer) RoutineSequentialSender(maxBatchSize int) {
 		peer.timersAnyAuthenticatedPacketTraversal()
 		peer.timersAnyAuthenticatedPacketSent()
 
+		// Per-peer download throttle. waitForRateBudget is a no-op for
+		// unthrottled peers (the hot path) — it loads an atomic pointer
+		// once and returns. For throttled peers it blocks THIS goroutine
+		// (RoutineSequentialSender is per-peer) so we never starve other
+		// peers' sends.
+		//
+		// Sum byte sizes of buffered packets (post-encryption, what
+		// actually goes on the wire) so the configured limit matches
+		// what an external speedtest would observe on the tunnel.
+		var bytesThisBatch int
+		for _, b := range bufs {
+			bytesThisBatch += len(b)
+		}
+		if bytesThisBatch > 0 {
+			rlCtx, rlCancel := rateLimitWaitCtx()
+			peer.waitForRateBudget(rlCtx, bytesThisBatch)
+			rlCancel()
+		}
+
 		err := peer.SendBuffers(bufs)
 		if dataSent {
 			peer.timersDataSent()
